@@ -4,6 +4,8 @@ A data warehouse project on Airbnb prices in 10 European cities, built layer by 
 raw data (Bronze), a clean analytical table (Silver), a star schema (Gold), a Postgres
 database, and a Power BI dashboard on top.
 
+![Airbnb Europe dashboard](https://github.com/user-attachments/assets/9e32259c-1c30-41c9-b5ca-d35cd92a5a8c)
+
 ## Dataset
 
 **Airbnb Prices in European Cities** from Kaggle
@@ -33,7 +35,6 @@ top of it.
 Airbnb_Europe_Data_Warehouse/
 ├── README.md
 ├── Airbnb_Europe_Bronze_Silver_Gold_Pipeline.ipynb
-├── dashboard.png
 ├── Airbnb.pbix
 ├── gold_tables.zip
 └── star_schema.sql
@@ -91,7 +92,7 @@ aggregate that matches the CSV output.
 - Average price by room type
 - Slicers for city and room type
 
-`dashboard.png` is a screenshot of the finished report.
+The screenshot at the top of this page is the finished report.
 
 ## Tools
 
