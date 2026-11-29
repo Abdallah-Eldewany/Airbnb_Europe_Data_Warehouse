@@ -35,7 +35,7 @@ top of it.
 Airbnb_Europe_Data_Warehouse/
 ├── README.md
 ├── Airbnb_Europe_Bronze_Silver_Gold_Pipeline.ipynb
-├── Airbnb.pbix
+├── Airbnb_Europe11.pbix
 ├── gold_tables.zip
 └── star_schema.sql
 ```
@@ -83,7 +83,7 @@ aggregate that matches the CSV output.
 
 ## Dashboard
 
-`Airbnb.pbix` connects to the Gold tables and contains:
+`Airbnb_Europe11.pbix` connects to the Gold tables and contains:
 
 - 4 KPI cards: total listings (51,707), average price (279.88), average guest satisfaction (92.63), superhost share (25.59%)
 - Average price by city (bar chart)
